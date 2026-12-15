@@ -16,4 +16,4 @@ Los datos fueron recogidos por Kristen Gorman y el programa Palmer Station LTER.
 - [Documentación y referencias de los datos](https://allisonhorst.github.io/palmerpenguins/)
 - [Artículo de Gorman, Williams y Fraser (2014)](https://doi.org/10.1371/journal.pone.0090081)
 
-Se utilizó IA generativa como apoyo para localizar la fuente y preparar la carga y verificación de los datos.
+
